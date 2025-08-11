@@ -1,0 +1,202 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    
+}
+
+body{
+    background-color:bisque;
+}
+
+.container1{
+    height: 80px;
+    /* border: 2px solid; */
+    display: flex;
+    background-color: rgb(242, 93, 48);
+    width: 80%;
+    margin-left: 155px;
+    margin-top: 5px;
+    border-radius: 10px;
+}
+
+.logo1{
+    margin-left: 20px;
+    /* border: 2px solid salmon; */
+}
+
+.smallnav{
+    display: flex;
+    margin-top: 10px;
+    /* border: 2px solid red; */
+    width: 70%;
+    margin-left: 10%;
+    justify-content: center;
+    color: white;
+}
+
+.cakes_pastries{
+    border: none;
+    font-size: 17px;
+    background-color: rgb(242, 93, 48);
+    color: white;
+    margin-left: 10px;
+}
+
+.snacks{
+    border: none;
+    font-size: 17px;
+    background-color: rgb(242, 93, 48);
+    margin-left: 30px;
+    color: white;
+}
+
+.deserts{
+    border: none;
+    font-size: 17px;
+    background-color: rgb(242, 93, 48);
+    margin-left: 40px;
+    color: white;
+}
+
+.about{
+    border: none;
+    font-size: 17px;
+    background-color: rgb(242, 93, 48);
+    margin-left: 35px;
+    color: white;
+}
+
+.anch{
+    text-decoration: none;
+    color: black;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+.item{
+    margin-left: 30px;
+    font-size: 18px;
+    margin-top: 25px;
+}
+
+.logo2{
+    margin-left:7% ;
+    margin-top: 25px;
+    font-size: 30px;
+}
+
+
+.para{
+    font-size: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.container2{
+    /* border: 2px solid orangered; */
+    /* height: 300px; */
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.child1{
+    /* border: 2px solid brown; */
+    width: 370px;
+    height: 180px;
+    display: flex;
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    /* margin-top: 10px; */
+    border-radius: 20px;
+    background-color:darkorange;
+}
+
+.cake1{
+    width: 150px;
+    height: 150px;
+    /* border: 2px solid green; */
+    margin-top: 15px;
+    margin-left: 10px;
+    
+}
+
+.cimg1{
+    border-radius: 20px;
+    height: 150px;
+}
+
+.content{
+    /* border: 2px solid red; */
+    height: 150px;
+    width: 199px;
+    margin-top: 15px;
+}
+
+.first_year{
+    margin-top: 15px;
+    color: white;
+    font-size: 20px;
+    padding: 15px;
+}
+
+.first_no{
+    /* margin-top: 20px; */
+    /* border: 2px solid lightsalmon; */
+    padding: 2px;
+    background-color: rgb(214, 63, 17);
+    color: white;
+    width: 60px;
+    margin-left: 20px;
+    border-radius: 6px;
+}
+
+.first_no1{
+    padding: 2px;
+    background-color: rgb(214, 63, 17);
+    color: white;
+    width: 95px;
+    margin-left: 20px;
+    border-radius: 6px;
+}
+
+.first_no2{
+    padding: 2px;
+    background-color: rgb(214, 63, 17);
+    color: white;
+    width: 75px;
+    margin-left: 20px;
+    border-radius: 6px;
+}
+
+.first_no3{
+    padding: 2px;
+    background-color: rgb(214, 63, 17);
+    color: white;
+    width: 110px;
+    margin-left: 20px;
+    border-radius: 6px;
+}
+
+.first_no4{
+    padding: 2px;
+    background-color: rgb(214, 63, 17);
+    color: white;
+    width: 120px;
+    margin-left: 20px;
+    border-radius: 6px;
+}
+
+.test{
+    margin-top: 10px;
+    margin-left:20px;
+    font-size: 10px;
+    color: white;
+}
+
